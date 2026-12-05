@@ -1,6 +1,6 @@
 # Billets de la Banque Fantôme
 
-Les planches A4 de SCAN-BILLET-2 : une planche par billet dessiné en atelier, remplie de ce seul dessin à taille réelle, avec traits de coupe.
+Les planches A4 de SCAN-BILLET-2 (772) et SCAN-BILLET-3 (595, ajoutées le 2026-12-05) : une planche par billet dessiné en atelier, remplie de ce seul dessin à taille réelle, avec traits de coupe.
 Servis par GitHub Pages à https://jeansonpechin.com/billets-banque-fantome/ et affichés sur la page
 « S'enrichir » de https://jeansonpechin.com/banque-fantome/senrichir/
 
